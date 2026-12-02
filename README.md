@@ -280,14 +280,6 @@ A full-stack apartment management application designed to streamline resident ma
 
 ---
 
-## 🎀 My Coding Companion
-
-<div align="center">
-  <img src="./github-mascot.png" width="400" alt="Pink-themed coding mascot" />
-</div>
-
----
-
 
 ## 🌐 Let's Connect!
 
